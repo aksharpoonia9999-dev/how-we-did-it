@@ -24,7 +24,6 @@
         max-width: 1400px;
         margin: 0 auto;
         width: 100%;
-        margin-left: 216px;
       }
       h1 {
         font-size: 42px;
@@ -37,6 +36,7 @@
       .content {
         display: flex;
         gap: 55px;
+        justify-content: center;
       }
       .box {
         height: 304px;
@@ -94,7 +94,9 @@
         margin-top: 20px;
       }
       .greatcode-box {
-        margin-top: 71.2px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
       }
       .icon {
         display: flex;
@@ -107,18 +109,8 @@
         color: white;
         transition: all 600ms ease-in-out;
       }
-      @media (max-width: 1280px) {
-        .container {
-          margin-left: 155px;
-        }
-      }
+
       @media (max-width: 1024px) {
-        .container {
-          margin-left: 80px;
-        }
-        .content {
-          display: block;
-        }
         button {
           margin-right: auto;
           margin-left: 0;
@@ -146,6 +138,8 @@
         .greatcode-box {
           display: flex;
           align-items: center;
+          justify-content: flex-start;
+          margin-top: 50px;
         }
       }
 
@@ -164,6 +158,7 @@
           display: flex;
           margin-top: 50px;
           align-items: center;
+          justify-content: flex-start;
         }
         .box {
           font-size: 14px;
@@ -243,7 +238,7 @@
 
       @media (max-width: 320px) {
         .container {
-          margin-left: 0px !important;
+          margin-left: 0 !important;
         }
         .content {
           display: block;
@@ -272,8 +267,7 @@
           font-size: 16px;
         }
         section {
-          padding-left: 20px;
-          padding-right: 20px;
+          padding: 10px;
         }
       }
     </style>
@@ -281,9 +275,9 @@
   <body>
     <section>
       <div class="container">
-        <h1>How We Did It</h1>
         <div class="content">
           <div class="code-box">
+            <h1>How We Did It</h1>
             <div class="code-area">
               <div class="box">
                 &lt;head&gt; <br />
